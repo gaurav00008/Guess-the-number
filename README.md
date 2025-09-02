@@ -1,6 +1,6 @@
 🎮 Guess the Number Game
 
-A fun and simple number guessing game built with HTML, CSS, and JavaScript.
+A fun and simple number guessing game built with HTML, CSS, and JavaScript along with the application of node.js at the back end. 
 The player tries to guess the correct number within a given range, with hints and feedback provided after each attempt.
 
 🚀 Features
